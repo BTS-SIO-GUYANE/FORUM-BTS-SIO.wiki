@@ -11,10 +11,10 @@ Ajouter des pages, en supprimer, bref ...
 En gros c'est un espace de rédaction collaboratifs.
 
 ### Les usages
-Éclaircir des points obscure dans l'utilisation des services github  
-Partager des astuces git et github  
-Expliquer comment s'utilise le FORUM  
-Partager les sources utilisés pour le dévellopement du projet  
+1. Éclaircir des points obscure dans l'utilisation des services github  
+2. Partager des astuces git et github  
+3. Expliquer comment s'utilise le FORUM  
+4. Partager les sources utilisés pour le dévellopement du projet  
 ... etc
 
-Ainsi bonne lecture, bonne rédaction, on vas le terminer ce projet !!!
+Ainsi bonne lecture, bonne rédaction, et on vas le terminer ce projet !!!
