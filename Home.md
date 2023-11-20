@@ -15,6 +15,6 @@ En gros c'est un espace de rédaction collaboratifs.
 Partager des astuces git et github  
 Expliquer comment s'utilise le FORUM  
 Partager les sources utilisés pour le dévellopement du projet  
-et ... etc
+... etc
 
 Ainsi bonne lecture, bonne rédaction, on vas le terminer ce projet !!!
