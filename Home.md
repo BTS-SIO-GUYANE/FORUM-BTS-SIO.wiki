@@ -3,7 +3,7 @@
 
 Bienvenue les gars sur le wiki du dépo FORUM-BTS-SIO !
 
-C'es un peut comme un livre que tout le monde peut éditer,
+C'es un peut comme un livre que tout le monde peut éditer,  
 modifier ou suprimer.
 
 Ajouter des pages, en supprimer, bref ...
